@@ -6,7 +6,7 @@
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Initialize Vite + React + TypeScript project: `npm create vite@latest portfolio-2025 -- --template react-ts`
+- [x] T001 Initialize Vite + React + TypeScript project: `npm create vite@latest portfolio-2025 -- --template react-ts`
 - [ ] T002 [P] Install dependencies: `npm install react@19 react-dom@19 gsap @gsap/react react-icons lucide-react react-hook-form @hookform/resolvers yup @emailjs/browser`
 - [ ] T003 [P] Install dev dependencies: `npm install -D tailwindcss@4.1 postcss autoprefixer daisyui@5 @types/react @types/react-dom eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin prettier eslint-plugin-prettier storybook @storybook/react @storybook/react-vite @storybook/addon-essentials`
 - [ ] T004 [P] Configure TailwindCSS in `tailwind.config.js`
