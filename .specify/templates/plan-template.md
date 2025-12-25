@@ -31,11 +31,7 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-- **Principle I: Atomic Design:** Does the feature design break down into atoms, molecules, and organisms?
-- **Principle II: Component-Based Architecture:** Is the feature built from reusable components?
-- **Principle III: Testability and Documentation:** Does the plan include creating Storybook stories for new components?
-- **Principle IV: Modern and Performant Tech Stack:** Does the feature use the approved tech stack (React 19, TS, TailwindCSS)?
-- **Principle V: Responsive and Accessible Design:** Does the plan account for mobile-first design and accessibility?
+[Gates determined based on constitution file]
 
 ## Project Structure
 
